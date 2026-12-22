@@ -40,7 +40,7 @@ This is a major release that aligns the form with the other Microsoft Entra ID d
 * Fixed adding owners and members: the task used the `id` of the selection while the form only returned the user principal name, so the bind URL was empty
 * Fixed errors in the naming data source being hidden (written with `Write-Verbose`)
 
-## [1.0.0]
+## [1.0.0] - 2021-11-08
 
 ### Added
 
