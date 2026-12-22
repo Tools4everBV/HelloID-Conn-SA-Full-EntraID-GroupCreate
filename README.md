@@ -87,7 +87,7 @@ Please follow the documentation steps on [HelloID Docs](https://docs.helloid.com
 ### Owners and members
 
 * Only enabled users can be selected. At least one owner is required, because a group created with application permissions otherwise has no owner.
-* Owners and members are added in the same request that creates the group (`owners@odata.bind` and `members@odata.bind`). Microsoft Graph supports up to 20 owners and members combined in this request.
+* Owners and members are added in the same request that creates the group (`owners@odata.bind` and `members@odata.bind`). Microsoft Graph supports up to 20 owners and members combined in this request. The form and the task do not check this limit: a selection above 20 fails at the Microsoft Graph call and the error is written to the audit log.
 
 ### Certificate-Based Authentication
 
